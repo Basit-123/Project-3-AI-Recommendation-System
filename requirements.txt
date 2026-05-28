@@ -1,0 +1,4 @@
+# DecodeLabs - Project 3 Requirements
+pandas
+scikit-learn
+numpy
